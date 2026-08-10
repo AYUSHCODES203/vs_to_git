@@ -1,1 +1,1 @@
-print("yush")
+print("ush pakhare")
